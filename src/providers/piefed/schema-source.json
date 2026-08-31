@@ -1,0 +1,10 @@
+{
+  "sourceUrl": "https://piefed.social/api/alpha/swagger.json",
+  "captureDate": "2026-12-04",
+  "sha256": "4020b3e775fff0640ea1091ea62738e95c09c0e1ff4b2272704ad612020ccd35",
+  "generator": {
+    "package": "openapi-typescript",
+    "version": "7.13.0",
+    "typescriptVersion": "6.0.3"
+  }
+}
