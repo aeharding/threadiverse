@@ -211,8 +211,21 @@ export function toSiteView(
   siteView: LemmyV1.SiteView,
   captcha_enabled: boolean,
 ): types.SiteView {
+  const { local_site } = siteView;
+
   return {
-    local_site: { ...siteView.local_site, captcha_enabled },
+    local_site: {
+      ...local_site,
+      captcha_enabled,
+      comment_downvotes: local_site.default_comment_downvotes,
+      comment_upvotes: local_site.default_comment_upvotes,
+      comments: local_site.local_comments,
+      communities: local_site.local_communities,
+      post_downvotes: local_site.default_post_downvotes,
+      post_upvotes: local_site.default_post_upvotes,
+      posts: local_site.local_posts,
+      users: local_site.local_users,
+    },
     site: siteView.site,
   };
 }

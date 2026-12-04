@@ -135,7 +135,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -229,7 +229,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -301,7 +301,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -349,7 +349,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -442,7 +442,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -497,7 +497,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -555,7 +555,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Edit community. */
@@ -590,7 +590,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Create a new community. */
@@ -625,7 +625,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -684,7 +684,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -736,7 +736,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -831,7 +831,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -880,7 +880,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -931,7 +931,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -981,7 +981,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -1029,7 +1029,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -1080,7 +1080,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -1131,7 +1131,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -1181,7 +1181,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -1230,7 +1230,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Create a new post flair in the community */
@@ -1265,7 +1265,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -1315,7 +1315,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -1362,7 +1362,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Edit feed. */
@@ -1397,7 +1397,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Create a new feed. */
@@ -1432,7 +1432,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -1490,7 +1490,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -1542,7 +1542,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -1592,7 +1592,339 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/feed/subscribe": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Get notifications for new posts in a feed. */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["FeedSubscribeRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["FeedView"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/blocklist": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get a blocklist, including the accounts on it */
+        get: {
+            parameters: {
+                query?: {
+                    id?: number;
+                    /** @description name@instance.tld, e.g. spammers@piefed.social */
+                    name?: string;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BlocklistView"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        /** Edit blocklist. */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["EditBlocklistRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BlocklistView"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        /** Create a new blocklist. */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["CreateBlocklistRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BlocklistView"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+                /** @description Too Many Requests */
+                429: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/blocklist/list": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get list of blocklists */
+        get: {
+            parameters: {
+                query?: {
+                    /** @description only return blocklists created by the authorized user */
+                    mine_only?: boolean;
+                    /** @description only return blocklists the authorized user is subscribed to (including their own) */
+                    subscribed_only?: boolean;
+                    /** @description include the accounts on each blocklist. Can be large. */
+                    include_blocked?: boolean;
+                    page?: number;
+                    limit?: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BlocklistListResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/blocklist/follow": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Subscribe / unsubscribe to a blocklist. Subscribing blocks everyone on it. */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["FollowBlocklistRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BlocklistView"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/blocklist/delete": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Delete a blocklist. */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["DeleteBlocklistRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["BlocklistView"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -1639,10 +1971,60 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/topic/subscribe": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Get notifications for new posts in a topic. */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["TopicSubscribeRequest"];
+                };
+            };
+            responses: {
+                /** @description Does not include children in response. */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["TopicSubscribeResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
         post?: never;
         delete?: never;
         options?: never;
@@ -1691,7 +2073,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -1747,7 +2129,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -1844,9 +2226,54 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/logout": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Logout / Revoke JWT token */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["LogoutResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
                     headers: {
                         [name: string]: unknown;
                     };
@@ -1947,7 +2374,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -1998,7 +2425,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -2022,8 +2449,6 @@ export interface paths {
                 query?: {
                     limit?: number;
                     page?: number;
-                    sort?: "Hot" | "Top" | "TopAll" | "New" | "Old" | "Controversial";
-                    unread_only?: boolean;
                 };
                 header?: never;
                 path?: never;
@@ -2049,7 +2474,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -2101,7 +2526,269 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/block/list_all": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get blocks of all types for a user. */
+        get: {
+            parameters: {
+                query?: {
+                    page?: number;
+                    limit?: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["UserAllBlockResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/filter/list": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get a list of the user's keyword filters. */
+        get: {
+            parameters: {
+                query?: {
+                    page?: number;
+                    limit?: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["FilterListResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/filter": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get information about a keyword filter. */
+        get: {
+            parameters: {
+                query: {
+                    filter_id: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["KeywordFilter"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        /** Edit keyword filter */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["EditFilterRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["KeywordFilter"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        /** Create a new keyword filter */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["AddFilterRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["KeywordFilter"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/filter/delete": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Delete a keyword filter */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["SingleFilterRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -2195,7 +2882,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -2245,7 +2932,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -2294,7 +2981,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -2345,7 +3032,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -2484,7 +3171,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -2534,7 +3221,107 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/follow": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Follow a user */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["UserFollowRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["UserFollowResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/unfollow": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Unfollow a user */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["UserUnfollowRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["UserUnfollowResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -2584,7 +3371,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -2634,7 +3421,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -2684,7 +3471,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -2693,7 +3480,7 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/api/alpha/api/alpha/user/register": {
+    "/api/alpha/user/register": {
         parameters: {
             query?: never;
             header?: never;
@@ -2734,7 +3521,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -2743,7 +3530,7 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/api/alpha/api/alpha/user/get_captcha": {
+    "/api/alpha/user/get_captcha": {
         parameters: {
             query?: never;
             header?: never;
@@ -2782,6 +3569,161 @@ export interface paths {
         };
         put?: never;
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/activity_alert/list": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Fetch the activity alerts for a user. */
+        get: {
+            parameters: {
+                query?: {
+                    /** @description Only this type of item will be returned. */
+                    type_?: "Posts" | "Comments" | "Communities" | "Topics" | "Feeds" | "Users";
+                    /** @description Ignored with `type_` = `Users`, `Feeds`, `Topics` */
+                    filter?: "All" | "Mine" | "Others";
+                    /** @description Sorted by date of activity alert creation */
+                    sort?: "New" | "Old";
+                    page?: number;
+                    limit?: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["FetchActivityAlertsResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/activity_alert": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Create an activity alert. */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["ActivityAlertRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["ActivityAlertResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/user/activity_alert/delete": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Create an activity alert. */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["ActivityAlertRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["ActivityAlertResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
         delete?: never;
         options?: never;
         head?: never;
@@ -2837,7 +3779,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -2889,7 +3831,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -2938,7 +3880,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -2988,7 +3930,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -3035,7 +3977,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Edit a comment. */
@@ -3070,7 +4012,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Create a comment. */
@@ -3105,7 +4047,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -3164,7 +4106,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -3214,7 +4156,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -3266,10 +4208,60 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/comment/report/resolve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Resolve or unresolve a comment report */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["PutCommentReportResolveRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["GetCommentReportResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
         post?: never;
         delete?: never;
         options?: never;
@@ -3318,7 +4310,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -3368,7 +4360,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -3418,7 +4410,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -3468,7 +4460,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -3518,7 +4510,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -3566,7 +4558,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -3628,7 +4620,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -3678,7 +4670,7 @@ export interface paths {
                         [name: string]: unknown;
                     };
                     content: {
-                        "application/json": components["schemas"]["ListPostsResponse"];
+                        "application/json": components["schemas"]["ListPostsResponse2"];
                     };
                 };
                 /** @description Bad Request */
@@ -3690,7 +4682,63 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/post/scheduled/list": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** List the user's scheduled posts */
+        get: {
+            parameters: {
+                query?: {
+                    q?: string;
+                    /** @description `New` means that the post with the next scheduled posting time will be returned first. `Relevance` only applies when querying with `q` */
+                    sort?: "New" | "Old" | "Relevance";
+                    /** @description `comm_name@instance.tld` format - local communities can omit the `@instance.tld` if convenient */
+                    community_name?: string;
+                    community_id?: number;
+                    include_deleted?: boolean;
+                    limit?: number;
+                    page?: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["ScheduledPostListResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -3738,7 +4786,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Edit a post. */
@@ -3773,7 +4821,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Create a new post. */
@@ -3808,7 +4856,132 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+                /** @description Too Many Requests */
+                429: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/post/scheduled": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get/fetch a scheduled post */
+        get: {
+            parameters: {
+                query: {
+                    id: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["GetScheduledPostResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        /** Edit a scheduled post. */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["EditScheduledPostRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["GetScheduledPostResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        /** Create a scheduled post. */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["CreateScheduledPostRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["GetScheduledPostResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -3868,7 +5041,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -3916,7 +5089,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -3968,7 +5141,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4017,7 +5190,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -4067,7 +5240,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -4118,7 +5291,57 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/post/scheduled/delete": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Delete a scheduled post. */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["DeleteScheduledPostRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["GetScheduledPostResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4168,9 +5391,113 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/post/report/list": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get list of comment reports. */
+        get: {
+            parameters: {
+                query?: {
+                    /** @description Limit reports to within a single community */
+                    community_id?: number;
+                    limit?: number;
+                    page?: number;
+                    /** @description Get the reports for a single post */
+                    post_id?: number;
+                    unresolved_only?: boolean;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["GetPostReportListResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/post/report/resolve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Resolve or unresolve a report */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["PutPostReportResolveRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["PostReportResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -4218,7 +5545,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4268,7 +5595,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4318,7 +5645,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4368,7 +5695,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4418,7 +5745,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4466,7 +5793,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -4518,7 +5845,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4568,7 +5895,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -4618,7 +5945,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -4677,7 +6004,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -4736,7 +6063,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -4795,7 +6122,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -4852,7 +6179,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -4905,7 +6232,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -4955,7 +6282,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -5004,7 +6331,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         /** Create a new private message. */
@@ -5039,7 +6366,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
                 /** @description Too Many Requests */
                 429: {
                     headers: {
@@ -5098,7 +6425,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -5148,7 +6475,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         delete?: never;
@@ -5186,7 +6513,7 @@ export interface paths {
                         [name: string]: unknown;
                     };
                     content: {
-                        "application/json": components["schemas"]["PrivateMessageResponse"];
+                        "application/json": components["schemas"]["PrivateMessageReportResponse"];
                     };
                 };
                 /** @description Bad Request */
@@ -5198,9 +6525,263 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/private_message/conversation/report": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Report a conversation */
+        post: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["ReportConversationRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/private_message/report/list": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get list of individual private message reports */
+        get: {
+            parameters: {
+                query?: {
+                    /** @description Restrict reports to within a single conversation */
+                    conversation_id?: number;
+                    /** @description Restrict reports to a single message */
+                    private_message_id?: number;
+                    limit?: number;
+                    page?: number;
+                    unresolved_only?: boolean;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["GetPrivateMessageReportListResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/private_message/conversation/report/list": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get list of reported conversations and conversations containing a reported private message */
+        get: {
+            parameters: {
+                query?: {
+                    /** @description Restrict reports to a single conversation */
+                    conversation_id?: number;
+                    limit?: number;
+                    page?: number;
+                    unresolved_only?: boolean;
+                    /** @description Number of most recent messages in the conversation to include in the response */
+                    message_history_limit?: number;
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["GetConversationReportListResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/private_message/report/resolve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Resolve or unresolve a private message report */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["PutPrivateMessageReportResolveRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["PrivateMessageReportResponse"];
+                    };
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/alpha/private_message/conversation/report/resolve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Resolve or unresolve a reported conversation */
+        put: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody: {
+                content: {
+                    "application/json": components["schemas"]["PutConversationReportResolveRequest"];
+                };
+            };
+            responses: {
+                /** @description OK */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description Bad Request */
+                400: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": components["schemas"]["DefaultError"];
+                    };
+                };
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
+            };
+        };
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -5247,7 +6828,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         put?: never;
@@ -5296,7 +6877,7 @@ export interface paths {
                         "application/json": components["schemas"]["DefaultError"];
                     };
                 };
-                422: components["responses"]["UNPROCESSABLE_ENTITY"];
+                422: components["responses"]["UNPROCESSABLE_CONTENT"];
             };
         };
         post?: never;
@@ -5338,6 +6919,10 @@ export interface components {
             comment_count: number;
             person_id: number;
             post_count: number;
+            /** @description Number of users following this account. This is total followers for local accounts, but only local followers for remote accounts. */
+            follower_count: number;
+            /** @description Number of users this accounts follows, only non-zero for local accounts */
+            following_count: number;
         };
         UserExtraField: {
             id: number;
@@ -5373,6 +6958,7 @@ export interface components {
              */
             published?: string;
             title?: string | null;
+            matrix_user_id?: string;
         };
         PersonView: {
             activity_alert: boolean;
@@ -5434,6 +7020,8 @@ export interface components {
             name: string;
             nsfw: boolean;
             ai_generated: boolean;
+            /** @example -1 = None, 0 = All, 2 = Community members, 4 = This instance, 6 = Trusted instances */
+            downvote_accept_mode: number;
             /**
              * Format: datetime
              * @example 2025-06-07T02:29:07.980084Z
@@ -5531,11 +7119,15 @@ export interface components {
             /** @description True for any visibility option other than Hide */
             show_bot_accounts: boolean;
             /** @description True for any visibility option other than Hide */
+            show_reposter_accounts: boolean;
+            /** @description True for any visibility option other than Hide */
             show_nsfl: boolean;
             /** @description True for any visibility option other than Hide */
             show_nsfw: boolean;
             show_read_posts: boolean;
             show_scores: boolean;
+            manually_approves_followers?: boolean | null;
+            posts_subject_to_admin_approval?: boolean | null;
         };
         LocalUserView: {
             counts: components["schemas"]["PersonAggregates"];
@@ -5595,6 +7187,8 @@ export interface components {
             defederation: string[];
             trusts: string[];
             registration_mode: string;
+            software: string;
+            monthsmonitored: number;
         };
         GetSiteInstanceChooserSearchResponseItem: {
             id: number;
@@ -5617,7 +7211,7 @@ export interface components {
             trusts: string[];
             registration_mode: string;
             language: string;
-            monthsmonitored: number;
+            monthsmonitored?: number;
         };
         GetSiteInstanceChooserSearchResponse: {
             result: components["schemas"]["GetSiteInstanceChooserSearchResponseItem"][];
@@ -5809,12 +7403,13 @@ export interface components {
             image_details?: components["schemas"]["WidthHeight"];
             cross_posts?: components["schemas"]["MiniCrossPosts"][];
             /** @enum {string} */
-            post_type: "Link" | "Discussion" | "Image" | "Video" | "Poll" | "Event";
+            post_type: "Link" | "Discussion" | "Image" | "Video" | "Poll" | "Event" | "Gallery";
             tags?: string | null;
             flair?: string | null;
             emoji_reactions?: components["schemas"]["Reactions"][] | null;
             event?: components["schemas"]["PostEvent"];
             poll?: components["schemas"]["PostPoll"];
+            gallery?: string[];
         };
         PostView: {
             banned_from_community: boolean;
@@ -5834,6 +7429,10 @@ export interface components {
             activity_alert?: boolean;
             alt_text?: string;
             my_vote?: number;
+            /** @description Should the post be blurred per the community/user settings? */
+            blurred?: boolean;
+            /** @description Would this post be otherwise blocked by a user filter? */
+            filtered?: boolean;
             /** @description See also the simpler 'flair' on post which can be used when editing */
             flair_list?: components["schemas"]["CommunityFlair"][];
             can_auth_user_moderate?: boolean;
@@ -5912,6 +7511,7 @@ export interface components {
         FeedView: {
             /** Format: url */
             actor_id: string;
+            activity_alert: boolean;
             ap_domain: string;
             /** @description Always empty list for resolve_object endpoint */
             children: components["schemas"]["FeedView"][];
@@ -6317,6 +7917,9 @@ export interface components {
             nsfw?: boolean;
             question_answer?: boolean;
             restricted_to_mods?: boolean;
+            ai_generated?: boolean;
+            /** @example -1 = None, 0 = All, 2 = Community members, 4 = This instance, 6 = Trusted instances */
+            downvote_accept_mode?: number;
             rules?: string;
         };
         EditCommunityRequest: {
@@ -6333,6 +7936,9 @@ export interface components {
             nsfw?: boolean;
             restricted_to_mods?: boolean;
             question_answer?: boolean;
+            ai_generated?: boolean;
+            /** @example -1 = None, 0 = All, 2 = Community members, 4 = This instance, 6 = Trusted instances */
+            downvote_accept_mode?: number;
             rules?: string;
         };
         SubscribeCommunityRequest: {
@@ -6532,7 +8138,77 @@ export interface components {
             feed_id: number;
             deleted: boolean;
         };
+        FeedSubscribeRequest: {
+            feed_id: number;
+            subscribe: boolean;
+        };
+        BlocklistView: {
+            id: number;
+            /** Format: url */
+            actor_id: string;
+            ap_domain: string;
+            /** @description URL-safe name of the blocklist, as in /b/name */
+            name: string;
+            title: string;
+            /** Format: markdown */
+            description?: string | null;
+            /** Format: html */
+            description_html?: string | null;
+            /** @description user_id of the blocklist creator/owner */
+            user_id: number;
+            /** @description Is the authorized user the creator of the blocklist? */
+            owner: boolean;
+            /** @description Is the authorized user subscribed to the blocklist? Always true for the owner. */
+            subscribed: boolean;
+            local: boolean;
+            subscriptions_count: number;
+            blocked_count: number;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            published: string;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            updated: string;
+            /** @description Accounts on the blocklist. Empty list when include_blocked is false. */
+            blocked: components["schemas"]["Person"][];
+            /** @description Only after create/edit: lines of 'members' that could not be found and were not added */
+            unresolved_members?: string[];
+        };
+        BlocklistListResponse: {
+            blocklists: components["schemas"]["BlocklistView"][];
+            next_page?: string | null;
+        };
+        FollowBlocklistRequest: {
+            blocklist_id: number;
+            follow: boolean;
+        };
+        CreateBlocklistRequest: {
+            /** @description URL-safe name/slug for the blocklist. Cannot be changed later. */
+            name: string;
+            title: string;
+            /** Format: markdown */
+            description?: string;
+            /** @description Newline-separated list of accounts to block, e.g. someone@lemmy.world */
+            members?: string;
+        };
+        EditBlocklistRequest: {
+            blocklist_id: number;
+            title?: string;
+            /** Format: markdown */
+            description?: string;
+            /** @description Newline-separated list of accounts to block; omit to keep the existing list */
+            members?: string;
+        };
+        DeleteBlocklistRequest: {
+            blocklist_id: number;
+            deleted: boolean;
+        };
         TopicView: {
+            activity_alert: boolean;
             children: components["schemas"]["TopicView"][];
             communities: components["schemas"]["Community"][];
             communities_count: number;
@@ -6544,6 +8220,20 @@ export interface components {
         };
         TopicListResponse: {
             topics: components["schemas"]["TopicView"][];
+        };
+        TopicSubscribeRequest: {
+            topic_id: number;
+            subscribe: boolean;
+        };
+        TopicSubscribeResponse: {
+            activity_alert: boolean;
+            communities: components["schemas"]["Community"][];
+            communities_count: number;
+            id: number;
+            name: string;
+            show_posts_from_children: boolean;
+            title: string;
+            parent_topic_id?: number | null;
         };
         DomainBlockRequest: {
             block: boolean;
@@ -6557,7 +8247,6 @@ export interface components {
             moderates: components["schemas"]["CommunityModeratorView"][];
             person_view: components["schemas"]["PersonView"];
             posts: components["schemas"]["PostView"][];
-            site?: components["schemas"]["Site"];
         };
         UserLoginRequest: {
             username: string;
@@ -6565,6 +8254,9 @@ export interface components {
         };
         UserLoginResponse: {
             jwt: string;
+        };
+        LogoutResponse: {
+            success: boolean;
         };
         UserUnreadCountsResponse: {
             /** @description Post and comment mentions */
@@ -6630,6 +8322,88 @@ export interface components {
             blocked: boolean;
             person_view: components["schemas"]["PersonView"];
         };
+        Domain: {
+            id: number;
+            name: string;
+            post_count: number;
+            /** @description Banned sitewide by the admins. */
+            banned: boolean;
+            /** @description Blocked by an individual user. */
+            blocked: boolean;
+            /** @description Reminder/disclaimer displayed on posts pointing to this domain. */
+            post_warning?: string;
+        };
+        UserAllBlockResponse: {
+            users: components["schemas"]["PersonView"][];
+            communities: components["schemas"]["CommunityView"][];
+            domains: components["schemas"]["Domain"][];
+            instances: components["schemas"]["Instance"][];
+            flair: components["schemas"]["CommunityFlair"][];
+            next_page?: string | null;
+        };
+        KeywordFilter: {
+            id: number;
+            title: string;
+            /** @description Apply filter to the home feed. */
+            filter_home: boolean;
+            /** @description Additionally apply filter outside the home feed, like on a community's page. */
+            filter_posts: boolean;
+            /** @description Note that this is currently unimplemented, but included for completeness */
+            filter_replies: boolean;
+            /** @enum {string} */
+            hide_type: "Hide" | "Transparent";
+            /**
+             * Format: date
+             * @description ISO8601 formatted date e.g. YYYY-MM-DD
+             */
+            expire_after: string | null;
+            /** @description Newline separated list of keywords (case insensitive) */
+            keywords: string;
+        };
+        FilterListResponse: {
+            filters: components["schemas"]["KeywordFilter"][];
+            next_page: string | null;
+        };
+        AddFilterRequest: {
+            title: string;
+            /** @description Apply filter to the home feed. */
+            filter_home: boolean;
+            /** @description Additionally apply filter outside the home feed, like on a community's page. */
+            filter_posts: boolean;
+            /** @description Note that this is currently unimplemented, but included for completeness */
+            filter_replies: boolean;
+            /** @enum {string} */
+            hide_type: "Hide" | "Transparent";
+            /**
+             * Format: date
+             * @description ISO8601 formatted date e.g. YYYY-MM-DD
+             */
+            expire_after: string | null;
+            /** @description Newline separated list of keywords (case insensitive) */
+            keywords: string;
+        };
+        EditFilterRequest: {
+            filter_id: number;
+            title?: string;
+            /** @description Apply filter to the home feed. */
+            filter_home?: boolean;
+            /** @description Additionally apply filter outside the home feed, like on a community's page. */
+            filter_posts?: boolean;
+            /** @description Note that this is currently unimplemented, but included for completeness */
+            filter_replies?: boolean;
+            /** @enum {string} */
+            hide_type?: "Hide" | "Transparent";
+            /**
+             * Format: date
+             * @description ISO8601 formatted date e.g. YYYY-MM-DD
+             */
+            expire_after?: string | null;
+            /** @description Newline separated list of keywords (case insensitive) */
+            keywords?: string;
+        };
+        SingleFilterRequest: {
+            filter_id: number;
+        };
         UserMarkAllReadResponse: {
             /** @description Should be empty list */
             replies: components["schemas"]["CommentReplyView"][];
@@ -6667,6 +8441,8 @@ export interface components {
             bot?: boolean;
             /** @enum {string} */
             bot_visibility?: "Show" | "Blur" | "Hide" | "Transparent";
+            /** @enum {string} */
+            reposter_visibility?: "Show" | "Blur" | "Hide" | "Transparent";
             /** @description Filter out communities with these words in their name. Pass null to remove any filters. */
             community_keyword_filter?: string[] | null;
             /**
@@ -6720,6 +8496,8 @@ export interface components {
             show_read_posts?: boolean;
             /** @description If profile shows up in the user list on the instance */
             searchable?: boolean;
+            /** @description Pass null to remove existing id */
+            matrix_user_id?: string | null;
         };
         UserSaveSettingsResponse: {
             my_user?: components["schemas"]["MyUserInfo"];
@@ -6786,6 +8564,18 @@ export interface components {
         UserSetFlairResponse: {
             person_view?: components["schemas"]["PersonView"];
         };
+        UserFollowRequest: {
+            user_id: number;
+        };
+        UserFollowResponse: {
+            ok?: string;
+        };
+        UserUnfollowRequest: {
+            user_id: number;
+        };
+        UserUnfollowResponse: {
+            ok?: string;
+        };
         UserSetNoteRequest: {
             person_id: number;
             /** @description Pass a value of null to remove existing note */
@@ -6829,7 +8619,38 @@ export interface components {
             uuid?: string;
         };
         FetchCaptchaResponse: {
-            ok?: components["schemas"]["CaptchaFields"][];
+            ok?: components["schemas"]["CaptchaFields"];
+        };
+        FetchActivityAlertsResponse: {
+            next_page?: string | null;
+            communities?: components["schemas"]["CommunityView"][];
+            posts?: components["schemas"]["PostView"][];
+            users?: components["schemas"]["PersonView"][];
+            comments?: components["schemas"]["CommentView"][];
+            /** @description Does not include children topics or constituent communities. */
+            topics?: components["schemas"]["TopicView"][];
+            /** @description Does not include children feeds or constituent communities. */
+            feeds?: components["schemas"]["FeedView"][];
+        };
+        /** @description At least one field is required, and only one item per field. */
+        ActivityAlertRequest: {
+            post_id?: number;
+            comment_id?: number;
+            person_id?: number;
+            topic_id?: number;
+            feed_id?: number;
+            community_id?: number;
+        };
+        /** @description Only fields with modified activity alerts are returned. */
+        ActivityAlertResponse: {
+            community?: components["schemas"]["CommunityView"];
+            post?: components["schemas"]["PostView"];
+            user?: components["schemas"]["PersonView"];
+            comment?: components["schemas"]["CommentView"];
+            /** @description Does not include children topics or constituent communities. */
+            topic?: components["schemas"]["TopicView"];
+            /** @description Does not include children feeds or constituent communities. */
+            feed?: components["schemas"]["FeedView"];
         };
         ListCommentsResponse: {
             comments: components["schemas"]["CommentView"][];
@@ -6941,6 +8762,10 @@ export interface components {
             comment_reports: components["schemas"]["CommentReportView"][];
             next_page?: string | null;
         };
+        PutCommentReportResolveRequest: {
+            report_id: number;
+            resolved: boolean;
+        };
         RemoveCommentRequest: {
             comment_id: number;
             removed: boolean;
@@ -6979,8 +8804,117 @@ export interface components {
             posts: components["schemas"]["PostView"][];
             next_page?: string | null;
         };
+        PostView2: {
+            banned_from_community: boolean;
+            community_id: number;
+            counts: components["schemas"]["PostAggregates"];
+            creator_id: number;
+            creator_banned_from_community: boolean;
+            creator_is_admin: boolean;
+            creator_is_moderator: boolean;
+            hidden: boolean;
+            post: components["schemas"]["Post"];
+            read: boolean;
+            saved: boolean;
+            /** @enum {string} */
+            subscribed: "Subscribed" | "NotSubscribed" | "Pending";
+            unread_comments: number;
+            activity_alert?: boolean;
+            my_vote?: number;
+            blurred?: boolean;
+            filtered?: boolean;
+            flair_list?: components["schemas"]["CommunityFlair"][];
+            can_auth_user_moderate?: boolean;
+        };
+        ListPostsResponse2: {
+            posts: components["schemas"]["PostView2"][];
+            next_page?: string | null;
+        };
+        ScheduledPost: {
+            ap_id: string;
+            community_id: number;
+            deleted: boolean;
+            id: number;
+            language_id: number;
+            local: boolean;
+            locked: boolean;
+            nsfw: boolean;
+            ai_generated: boolean;
+            removed: boolean;
+            sticky: boolean;
+            instance_sticky: boolean;
+            title: string;
+            user_id: number;
+            alt_text?: string;
+            /** Format: markdown */
+            body?: string;
+            /** Format: url */
+            small_thumbnail_url?: string;
+            /** Format: url */
+            thumbnail_url?: string;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            updated?: string;
+            /** Format: url */
+            url?: string;
+            image_details?: components["schemas"]["WidthHeight"];
+            cross_posts?: components["schemas"]["MiniCrossPosts"][];
+            /** @enum {string} */
+            post_type: "Link" | "Discussion" | "Image" | "Video" | "Poll" | "Event" | "Gallery";
+            tags?: string | null;
+            flair?: string | null;
+            emoji_reactions?: components["schemas"]["Reactions"][] | null;
+            event?: components["schemas"]["PostEvent"];
+            poll?: components["schemas"]["PostPoll"];
+            gallery?: string[];
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            created: string;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            next_scheduled_for: string;
+            /** @enum {string} */
+            repeat: "None" | "Daily" | "Weekly" | "Monthly";
+        };
+        ScheduledPostView: {
+            banned_from_community: boolean;
+            community: components["schemas"]["Community"];
+            counts: components["schemas"]["PostAggregates"];
+            creator: components["schemas"]["Person"];
+            creator_banned_from_community: boolean;
+            creator_is_admin: boolean;
+            creator_is_moderator: boolean;
+            /** @enum {string} */
+            subscribed: "Subscribed" | "NotSubscribed" | "Pending";
+            activity_alert?: boolean;
+            alt_text?: string;
+            /** @description Should the post be blurred per the community/user settings? */
+            blurred?: boolean;
+            /** @description Would this post be otherwise blocked by a user filter? */
+            filtered?: boolean;
+            /** @description See also the simpler 'flair' on post which can be used when editing */
+            flair_list?: components["schemas"]["CommunityFlair"][];
+            can_auth_user_moderate?: boolean;
+            scheduled_post: components["schemas"]["ScheduledPost"];
+        };
+        ScheduledPostListResponse: {
+            scheduled_posts: components["schemas"]["ScheduledPostView"][];
+            next_page?: string | null;
+        };
         GetPostResponse: {
             post_view: components["schemas"]["PostView"];
+            community_view?: components["schemas"]["CommunityView"];
+            moderators?: components["schemas"]["CommunityModeratorView"][];
+            cross_posts?: components["schemas"]["PostView"][];
+        };
+        GetScheduledPostResponse: {
+            scheduled_post_view: components["schemas"]["ScheduledPostView"];
             community_view?: components["schemas"]["CommunityView"];
             moderators?: components["schemas"]["CommunityModeratorView"][];
             cross_posts?: components["schemas"]["PostView"][];
@@ -7039,14 +8973,51 @@ export interface components {
             community_id: number;
             /** @description Will be used for image posts or link posts that point to images */
             alt_text?: string;
+            /** Format: markdown */
             body?: string;
             /** Format: url */
             url?: string;
+            /**
+             * Format: url
+             * @description Thumbnail image, retrieved from og:image in linked web page
+             */
+            og_image_url?: string;
             nsfw?: boolean;
             ai_generated?: boolean;
             language_id?: number;
             event?: components["schemas"]["PostEvent"] | null;
             poll?: components["schemas"]["PostPoll"] | null;
+        };
+        CreateScheduledPostRequest: {
+            title: string;
+            community_id: number;
+            /** @description Will be used for image posts or link posts that point to images */
+            alt_text?: string;
+            /** Format: markdown */
+            body?: string;
+            /** Format: url */
+            url?: string;
+            /**
+             * Format: url
+             * @description Thumbnail image, retrieved from og:image in linked web page
+             */
+            og_image_url?: string;
+            nsfw?: boolean;
+            ai_generated?: boolean;
+            language_id?: number;
+            event?: components["schemas"]["PostEvent"] | null;
+            poll?: components["schemas"]["PostPoll"] | null;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            scheduled_for: string;
+            /**
+             * @description Will default to `None` if field is omitted
+             * @default None
+             * @enum {string}
+             */
+            repeat: "None" | "Daily" | "Weekly" | "Monthly";
         };
         EditPostRequest: {
             post_id: number;
@@ -7060,6 +9031,7 @@ export interface components {
              */
             url?: string | null;
             nsfw?: boolean;
+            ai_generated?: boolean;
             language_id?: number;
             event?: components["schemas"]["PostEvent"] | null;
             poll?: components["schemas"]["PostPoll"] | null;
@@ -7068,7 +9040,39 @@ export interface components {
             /** @description Flair, separated by commas with no hash character */
             flair?: string | null;
         };
+        EditScheduledPostRequest: {
+            post_id: number;
+            /** @description Pass null to remove the existing alt text */
+            alt_text?: string | null;
+            title?: string;
+            body?: string;
+            /**
+             * Format: url
+             * @description Pass value of null to remove the post url
+             */
+            url?: string | null;
+            nsfw?: boolean;
+            ai_generated?: boolean;
+            language_id?: number;
+            event?: components["schemas"]["PostEvent"] | null;
+            poll?: components["schemas"]["PostPoll"] | null;
+            /** @description Hashtags, separated by commas with no hash character */
+            tags?: string | null;
+            /** @description Flair, separated by commas with no hash character */
+            flair?: string | null;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            scheduled_for?: string;
+            /** @enum {string} */
+            repeat?: "None" | "Daily" | "Weekly" | "Monthly";
+        };
         DeletePostRequest: {
+            post_id: number;
+            deleted: boolean;
+        };
+        DeleteScheduledPostRequest: {
             post_id: number;
             deleted: boolean;
         };
@@ -7090,6 +9094,8 @@ export interface components {
             original_post_body: string;
             reason: string;
             resolved: boolean;
+            /** @description Additional context/information to accompany the report */
+            description?: string;
             /**
              * Format: datetime
              * @example 2025-06-07T02:29:07.980084Z
@@ -7097,22 +9103,45 @@ export interface components {
             published?: string;
         };
         PostReportView: {
-            post_report: components["schemas"]["PostReport"];
-            post: components["schemas"]["Post"];
+            banned_from_community: boolean;
             community: components["schemas"]["Community"];
-            creator: components["schemas"]["Person"];
-            post_creator: components["schemas"]["Person"];
             counts: components["schemas"]["PostAggregates"];
+            creator: components["schemas"]["Person"];
             creator_banned_from_community: boolean;
-            creator_is_moderator: boolean;
             creator_is_admin: boolean;
-            creator_blocked: boolean;
+            creator_is_moderator: boolean;
+            hidden: boolean;
+            post: components["schemas"]["Post"];
+            read: boolean;
+            saved: boolean;
             /** @enum {string} */
             subscribed: "Subscribed" | "NotSubscribed" | "Pending";
-            saved: boolean;
+            unread_comments: number;
+            activity_alert?: boolean;
+            alt_text?: string;
+            my_vote?: number;
+            /** @description Should the post be blurred per the community/user settings? */
+            blurred?: boolean;
+            /** @description Would this post be otherwise blocked by a user filter? */
+            filtered?: boolean;
+            /** @description See also the simpler 'flair' on post which can be used when editing */
+            flair_list?: components["schemas"]["CommunityFlair"][];
+            can_auth_user_moderate?: boolean;
+            post_report: components["schemas"]["PostReport"];
+            /** @description Creator of the reported post */
+            post_creator: components["schemas"]["Person"];
+            creator_blocked: boolean;
         };
         PostReportResponse: {
             post_report_view: components["schemas"]["PostReportView"];
+        };
+        GetPostReportListResponse: {
+            post_reports: components["schemas"]["PostReportView"][];
+            next_page?: string | null;
+        };
+        PutPostReportResolveRequest: {
+            report_id: number;
+            resolved: boolean;
         };
         LockPostRequest: {
             post_id: number;
@@ -7177,6 +9206,10 @@ export interface components {
             activity_alert?: boolean;
             alt_text?: string;
             my_vote?: number;
+            /** @description Should the post be blurred per the community/user settings? */
+            blurred?: boolean;
+            /** @description Would this post be otherwise blocked by a user filter? */
+            filtered?: boolean;
             /** @description See also the simpler 'flair' on post which can be used when editing */
             flair_list?: components["schemas"]["CommunityFlair"][];
             can_auth_user_moderate?: boolean;
@@ -7260,6 +9293,85 @@ export interface components {
             private_message_id: number;
             reason: string;
         };
+        PrivateMessageReport: {
+            id: number;
+            /** @description User id of the reporter */
+            creator_id: number;
+            private_message_id: number;
+            original_pm_text: string;
+            reason: string | null;
+            resolved: boolean;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            published: string;
+        };
+        PrivateMessageReportView: {
+            private_message_report?: components["schemas"]["PrivateMessageReport"];
+            private_message?: components["schemas"]["PrivateMessage"];
+            private_message_creator?: components["schemas"]["Person"];
+            creator?: components["schemas"]["Person"];
+        };
+        PrivateMessageReportResponse: {
+            private_message_report_view?: components["schemas"]["PrivateMessageReportView"];
+        };
+        ReportConversationRequest: {
+            conversation_id: number;
+            reason: string;
+        };
+        GetPrivateMessageReportListResponse: {
+            private_message_reports: components["schemas"]["PrivateMessageReportView"][];
+            next_page?: string | null;
+        };
+        ConversationReport: {
+            id: number;
+            /** @description User id of the reporter */
+            creator_id: number;
+            conversation_id: number;
+            reason: string | null;
+            /** @description Any other additional information provided by the reporter */
+            description: string | null;
+            resolved: boolean;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            published: string;
+        };
+        ConversationInfoView: {
+            id: number;
+            members?: components["schemas"]["Person"][];
+            creator_id: number;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            published: string;
+            /**
+             * Format: datetime
+             * @example 2025-06-07T02:29:07.980084Z
+             */
+            updated: string;
+        };
+        ConversationReportView: {
+            conversation_report: components["schemas"]["ConversationReport"];
+            conversation_information: components["schemas"]["ConversationInfoView"];
+            message_history?: components["schemas"]["PrivateMessageView"][];
+            creator: components["schemas"]["Person"];
+        };
+        GetConversationReportListResponse: {
+            conversation_reports: components["schemas"]["ConversationReportView"][];
+            next_page?: string | null;
+        };
+        PutPrivateMessageReportResolveRequest: {
+            report_id: number;
+            resolved: boolean;
+        };
+        PutConversationReportResolveRequest: {
+            report_id: number;
+            resolved: boolean;
+        };
         UserRegistration: {
             answer: string | null;
             /**
@@ -7292,8 +9404,8 @@ export interface components {
         };
     };
     responses: {
-        /** @description Unprocessable Entity */
-        UNPROCESSABLE_ENTITY: {
+        /** @description Unprocessable Content */
+        UNPROCESSABLE_CONTENT: {
             headers: {
                 [name: string]: unknown;
             };

@@ -141,9 +141,7 @@ to the fake's host, type-checked against the provider's real API types:
 
 ```ts
 fake.on.getPosts({
-  json: fake.build.pagedResponse([
-    /* provider wire objects, typed */
-  ]),
+  json: fake.build.pagedResponse([/* provider wire objects, typed */]),
 });
 ```
 

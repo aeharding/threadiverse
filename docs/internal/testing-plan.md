@@ -35,9 +35,7 @@ fake.seed.loggedInAs(alex);
 // behavior
 fake.once.getSite({ error: { code: "rate_limited", status: 400 } });
 fake.on.getPosts({
-  json: fake.build.pagedResponse([
-    /* custom wire */
-  ]),
+  json: fake.build.pagedResponse([/* custom wire */]),
 });
 ```
 

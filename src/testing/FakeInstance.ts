@@ -97,8 +97,7 @@ export type RecordedCall = {
 };
 
 export type Responder =
-  | ((call: RecordedCall) => FakeResponse | Promise<FakeResponse>)
-  | FakeResponse;
+  ((call: RecordedCall) => FakeResponse | Promise<FakeResponse>) | FakeResponse;
 
 type DecodableOperation<Ops extends Record<string, OperationDef>> = {
   [K in keyof Ops]: Ops[K]["decode"] extends (call: RecordedCall) => unknown

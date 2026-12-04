@@ -21,11 +21,7 @@ export interface SeedSearchResults {
 
 /** Canonical `SearchType` values (see src/types/SearchType.ts) */
 export type SeedSearchType =
-  | "all"
-  | "comments"
-  | "communities"
-  | "posts"
-  | "users";
+  "all" | "comments" | "communities" | "posts" | "users";
 
 /**
  * Case-insensitive substring match over the fields a user would expect to

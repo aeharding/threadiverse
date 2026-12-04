@@ -61,6 +61,7 @@ export function createPiefedBuilders({
       actor_id: `https://${host}/c/${name}`,
       ai_generated: false,
       deleted: false,
+      downvote_accept_mode: 0,
       hidden: false,
       id: over.id ?? DEFAULT_COMMUNITY_ID,
       instance_id: 1,
@@ -235,6 +236,8 @@ export function createPiefedBuilders({
       activity_alert: false,
       counts: {
         comment_count: 0,
+        follower_count: 0,
+        following_count: 0,
         person_id: subject.id,
         post_count: 0,
       },
@@ -308,6 +311,7 @@ export function createPiefedBuilders({
       show_nsfl: false,
       show_nsfw: false,
       show_read_posts: true,
+      show_reposter_accounts: true,
       show_scores: true,
     };
   }
@@ -322,7 +326,13 @@ export function createPiefedBuilders({
       follows: [],
       instance_blocks: [],
       local_user_view: {
-        counts: { comment_count: 0, person_id: subject.id, post_count: 0 },
+        counts: {
+          comment_count: 0,
+          follower_count: 0,
+          following_count: 0,
+          person_id: subject.id,
+          post_count: 0,
+        },
         local_user: localUser(),
         person: subject,
       },
