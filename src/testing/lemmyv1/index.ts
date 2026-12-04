@@ -434,8 +434,7 @@ export class FakeLemmyV1Instance extends FakeInstance {
       const results = searchSeed(seed, {
         term: call.query.get("search_term") ?? undefined,
         type: (call.query.get("type_") ?? undefined) as
-          | SeedSearchType
-          | undefined,
+          SeedSearchType | undefined,
       });
 
       // One cursor across the concatenated result set, matching how the

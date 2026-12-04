@@ -8,6 +8,7 @@ import {
   toCommunity,
   toPostReportView,
   toPostView,
+  toSiteView,
   toSupportedNotificationView,
 } from "../src/providers/lemmyv1/compat";
 
@@ -67,6 +68,35 @@ describe("v1 compat - latest API shapes", () => {
     } as never);
 
     expect(view.tags).toEqual([tag]);
+  });
+
+  it("maps renamed LocalSite vote defaults and local counts", () => {
+    const view = toSiteView(
+      {
+        local_site: {
+          default_comment_downvotes: "subscribed",
+          default_comment_upvotes: "all",
+          default_post_downvotes: "local",
+          default_post_upvotes: "disable",
+          local_comments: 89,
+          local_communities: 20,
+          local_posts: 610,
+          local_users: 1793,
+        },
+        site: { ap_id: "https://ds9.lemmy.ml/", name: "DS9" },
+      } as never,
+      true,
+    );
+
+    expect(view.local_site.captcha_enabled).toBe(true);
+    expect(view.local_site.comment_downvotes).toBe("subscribed");
+    expect(view.local_site.comment_upvotes).toBe("all");
+    expect(view.local_site.post_downvotes).toBe("local");
+    expect(view.local_site.post_upvotes).toBe("disable");
+    expect(view.local_site.comments).toBe(89);
+    expect(view.local_site.communities).toBe(20);
+    expect(view.local_site.posts).toBe(610);
+    expect(view.local_site.users).toBe(1793);
   });
 });
 

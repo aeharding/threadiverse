@@ -96,8 +96,7 @@ class ThreadiverseClient {
   private delegateClient: BaseClient | undefined;
 
   private discoveredSoftware:
-    | Awaited<ReturnType<typeof resolveSoftware>>
-    | undefined;
+    Awaited<ReturnType<typeof resolveSoftware>> | undefined;
 
   private discoveryCache: DiscoveryCache;
 

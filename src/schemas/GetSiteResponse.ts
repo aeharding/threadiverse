@@ -23,7 +23,7 @@ export const MyUserInfo = z.object({
   person_blocks: z.array(Person),
 });
 
-export const FederationMode = z.enum(["all", "local", "disable"]);
+export const FederationMode = z.enum(["all", "local", "subscribed", "disable"]);
 
 export const LocalSite = z.object({
   /**
