@@ -7003,6 +7003,10 @@ export interface components {
             /** Format: markdown */
             sidebar_md?: string;
             user_count?: number;
+            captcha_enabled: boolean;
+            /** Format: markdown */
+            application_question?: string;
+            require_email_verification: boolean;
         };
         Community: {
             /**
@@ -8602,16 +8606,17 @@ export interface components {
             password: string;
             password_verify: string;
             show_nsfw?: boolean;
-            email?: string;
+            /** Format: email */
+            email: string;
             captcha_uuid?: string;
             captcha_answer?: string;
             honeypot?: string;
             answer?: string;
         };
         UserRegistrationResponse: {
-            jwt?: string;
-            registration_created?: boolean;
-            verify_email_sent?: boolean;
+            jwt: string | null;
+            registration_created: boolean;
+            verify_email_sent: boolean;
         };
         CaptchaFields: {
             png?: string;
